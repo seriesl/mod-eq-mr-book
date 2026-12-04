@@ -1,0 +1,26 @@
+# build outputs
+_build/
+code/build/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# local files, not part of the book
+archive/
+/burgers.h5
+/burgers.xdmf
+/CMakeLists.txt
+code/burgers.dat
+code/burgers_os_2d copy.cpp
+
+# 2D Burgers case, removed from the book for the moment
+contents/numeric/burgers_2d.ipynb
+data/burgers_2d/
+code/burgers_os_2d.cpp
+code/generate_data_2d.py
+code/mrpost2d.py
+
+# former scripts (replaced by code/run_*.sh)
+code/generate_data.py
+code/make_notebooks.py
+data/validation.csv

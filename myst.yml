@@ -1,0 +1,40 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  title: Modified equation and error analyses of Finite Volume schemes on adaptive meshes tackling convection PDEs
+  description: Companion book of the paper "Error analyses of Finite Volume schemes on adaptive meshes for convection PDEs through the combination of multiresolution analysis and modified equation theory" (2026)
+  github: https://github.com/seriesl/mod-eq-mr-book
+  keywords:
+    - adaptive multiresolution
+    - modified equation
+    - finite volume
+    - samurai
+  math:
+    '\ellmax': '\bar{\ell}'
+    '\ellmin': '\underline{\ell}'
+  exclude:
+    - README.md
+    - code/build/**
+    - archive/**
+    - contents/numeric/burgers_2d.ipynb
+  toc:
+    - file: contents/index.md
+    - title: Error analysis with symbolic computing
+      children:
+        - file: contents/symbolic/ErrorAnalysis_OSMP_MRA.ipynb
+    - title: Error analysis on adaptive meshes
+      children:
+        - file: contents/numeric/index.md
+        - file: contents/numeric/codes.md
+        - title: 1D linear advection
+          children:
+            - pattern: contents/numeric/advection_1d/*.ipynb
+        - title: 1D inviscid Burgers
+          children:
+            - pattern: contents/numeric/burgers_1d/*.ipynb
+site:
+  template: book-theme
+  options:
+    hide_toc: false
+    favicon: favicon.png
+    logo: logo.png

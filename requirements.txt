@@ -1,0 +1,8 @@
+# Python packages to build the book (used by the continuous integration, see .github/workflows/deploy.yml)
+jupyter-book>=2
+ipykernel
+numpy
+sympy
+matplotlib
+plotly
+h5py

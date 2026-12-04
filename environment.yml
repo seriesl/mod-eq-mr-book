@@ -1,0 +1,20 @@
+# Environment to build the book (post-processing only) and, optionally, to rerun the simulations.
+name: mod-eq-mr-book
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - jupyter-book>=2
+  - nodejs
+  - ipykernel
+  - nbclient
+  - nbformat
+  - numpy
+  - sympy
+  - matplotlib
+  - plotly
+  - h5py
+  # to rerun the simulations (code/run_advection_1d.sh, code/run_burgers_1d.sh):
+  - samurai
+  - cmake
+  - cxx-compiler
